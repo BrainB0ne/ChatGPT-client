@@ -1302,7 +1302,7 @@ function showAboutDialog() {
     type: 'info',
     title: 'About ChatGPT-EX',
     message: 'ChatGPT-EX',
-    detail: `Extended ChatGPT Desktop Client Wrapper\nVersion ${app.getVersion()}`,
+    detail: `Extended ChatGPT Desktop Client Wrapper\nVersion ${app.getVersion()}\nElectron ${process.versions.electron}`,
     buttons: ['OK']
   });
 }

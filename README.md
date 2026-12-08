@@ -112,7 +112,7 @@ npm install
 ## Upgrade to Electron 43
 
 ```bash
-npm install --save-dev --save-exact electron@43.7.9
+npm install --save-dev --save-exact electron@43.9.1
 ```
 
 ## Run the app
